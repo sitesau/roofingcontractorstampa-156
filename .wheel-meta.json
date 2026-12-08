@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1145,
+  "structure": "umbrella",
+  "slug": "roofingcontractorstampa-156",
+  "project": "roof-repair-tampa-beginner-guide-99d228aced11cf1d60dd23ee0cecee",
+  "parent_t1_ref": "roofingcontractorstampa-012",
+  "node_role": "buffer",
+  "money_target": "roofingcontractorstampa.com",
+  "primary_kw": "roof repair tampa beginner guide",
+  "intended_url": "http://roof-repair-tampa-beginner-guide-99d228aced11cf1d60dd23ee0cecee.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "33606eb711fe7710",
+  "links": [
+    {
+      "target_url": "https://sites-e470-1.web.app/roof-repair-tampa-012/",
+      "anchor": "the roof repair tampa overview",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
